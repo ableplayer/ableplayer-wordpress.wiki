@@ -1,1 +1,1 @@
-Use this wiki to browse documentation and generated examples for the filters and actions available in the Able Player WordPress plugin.
+Use this wiki to [browse documentation](https://github.com/ableplayer/ableplayer-wordpress/wiki/Hooks) and generated examples for the filters and actions available in the Able Player WordPress plugin.
