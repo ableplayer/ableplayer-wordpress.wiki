@@ -20,7 +20,7 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$url` URL to Able Player root directory.
+- *`string`* `$url` Default URL to Able Player JS file.
 - *`bool`* `$debug` True if environment is in debugging.
 
 ## Returns
