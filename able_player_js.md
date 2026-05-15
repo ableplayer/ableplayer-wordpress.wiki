@@ -1,0 +1,39 @@
+
+Filter the Able Player JS URL.
+
+## Auto-generated Example
+
+```php
+add_filter(
+   'able_player_js',
+    function(
+        string $url,
+        bool $debug
+    ) {
+        // Your code here.
+        return $url;
+    },
+    10,
+    2
+);
+```
+
+## Parameters
+
+- *`string`* `$url` URL to Able Player root directory.
+- *`bool`* `$debug` True if environment is in debugging.
+
+## Returns
+
+`string` 
+
+## Files
+
+- [src/ableplayer.php:99](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/ableplayer.php#L99)
+```php
+apply_filters( 'able_player_js', plugins_url( 'build', __FILE__ ) . '/' . $js_file, $debug )
+```
+
+
+
+[← All Hooks](Hooks)
