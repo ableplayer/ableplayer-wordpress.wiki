@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [src/inc/settings.php:534](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/inc/settings.php#L534)
+- [src/inc/settings.php:547](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/inc/settings.php#L547)
 ```php
 apply_filters( 'ableplayer_capability', 'manage_options' )
 ```
