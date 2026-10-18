@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/ableplayer.php:110](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/ableplayer.php#L110)
+- [src/ableplayer.php:114](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/ableplayer.php#L114)
 ```php
 apply_filters( 'able_player_css', plugins_url( '', __FILE__ ) . '/' . $css_file, $debug )
 ```
