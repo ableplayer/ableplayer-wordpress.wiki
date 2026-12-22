@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/ableplayer.php:126](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/ableplayer.php#L126)
+- [src/ableplayer.php:127](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/ableplayer.php#L127)
 ```php
 apply_filters( 'ableplayer_dependencies', $dependencies, $debug )
 ```

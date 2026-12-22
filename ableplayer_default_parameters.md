@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [src/ableplayer.php:395](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/ableplayer.php#L395)
+- [src/ableplayer.php:396](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/ableplayer.php#L396)
 ```php
 apply_filters( 'ableplayer_default_parameters', $params )
 ```

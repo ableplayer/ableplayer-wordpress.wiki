@@ -29,9 +29,14 @@ add_filter(
 
 ## Files
 
-- [src/ableplayer.php:103](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/ableplayer.php#L103)
+- [src/ableplayer.php:104](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/ableplayer.php#L104)
 ```php
 apply_filters( 'able_player_js', plugins_url( 'node_modules/ableplayer/build', __FILE__ ) . '/' . $js_file, $debug )
+```
+
+- [src/inc/block.php:41](https://github.com/ableplayer/ableplayer-wordpress/blob/main/src/inc/block.php#L41)
+```php
+apply_filters( 'able_player_js', plugins_url( 'node_modules/ableplayer/build/' . $player_js, $base ), $debug )
 ```
 
 
